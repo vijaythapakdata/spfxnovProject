@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "spfx-form-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/spfxForm/SpfxFormWebPart.js",
+          "manifest": "./src/webparts/spfxForm/SpfxFormWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SpfxFormWebPartStrings": "lib/webparts/spfxForm/loc/{locale}.js"
+  }
+}
